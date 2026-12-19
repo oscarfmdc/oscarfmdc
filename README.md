@@ -59,9 +59,9 @@
 
 ## Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Infraestructura de Inteligencia Artificial: Guía 2027](https://aprenderbigdata.com/infraestructura-inteligencia-artificial/)
 - [Transición a Ingeniero de Datos en 2027: Hoja de Ruta Real](https://aprenderbigdata.com/transicion-ingeniero-de-datos/)
 - [5 Tipos de Pipelines de Datos Reales](https://aprenderbigdata.com/5-tipos-de-pipelines-de-datos-reales/)
 - [Aprender SQL para Ingeniería de Datos: Lo que me habría gustado saber antes de empezar](https://aprenderbigdata.com/aprender-sql-para-ingenieria-de-datos/)
 - [Cómo detectar cursos de IA engañosos y evitar perder tiempo y dinero](https://aprenderbigdata.com/detectar-cursos-ia-enganosos/)
-- [Cómo destacar como Data Engineer Junior en el mercado actual](https://aprenderbigdata.com/como-destacar-como-data-engineer-junior/)
 <!-- BLOG-POST-LIST:END -->
